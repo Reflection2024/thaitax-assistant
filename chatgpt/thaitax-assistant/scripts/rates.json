@@ -45,8 +45,8 @@
       0.02
     ],
     "e_wht_valid_until": "2027-12-31",
-    "verified": "2026-11-12",
-    "source": "rd.go.th withholding tables; e-WHT 1% extension to 31 Dec 2027 approved by Cabinet 16 Jun 2026 (retroactive from 1 Jan 2026); confirm the Ministerial Regulation is gazetted before applying"
+    "verified": "2026-12-01",
+    "source": "rd.go.th withholding tables; e-WHT 1% for payments 1 Jan 2026 - 31 Dec 2027 under Ministerial Regulation No. 402 (B.E. 2569), Royal Gazette vol. 143 part 63 Kor, 9 Oct 2026 (rd.go.th/fileadmin/user_upload/kormor/newlaw/mr402.pdf); verified 2026-12-01"
   },
   "pit": {
     "bands": [
@@ -127,7 +127,14 @@
     },
     "donation_cap_ratio": 0.1,
     "verified": "2026-11-11",
-    "source": "rd.go.th (Revenue Code rates as amended by Act No. 44 B.E. 2560); bands verified 2026-11-11"
+    "source": "rd.go.th (Revenue Code rates as amended by Act No. 44 B.E. 2560); bands verified 2026-11-11",
+    "temporary_allowances_2026": {
+      "flood_repair_house_max": 100000,
+      "flood_repair_vehicle_max": 30000,
+      "conditions": "individuals; flood damage 15 May - 31 Dec 2026 in a declared disaster area; actual repair costs paid in that period; house: owner, tenant or user; car/motorcycle: owner or hire-purchase buyer; several properties or vehicles share one cap; RD Director-General rules apply",
+      "source": "Ministerial Regulation (MoF), Royal Gazette vol. 143 part 72 Kor, 13 Nov 2026 (ratchakitcha.soc.go.th/documents/137479.pdf); verified 2026-12-01",
+      "not_law_yet": "Thai-Cambodia border damage deduction (same caps, damage 24 Jul 2025 - 31 Dec 2026, 7 provinces): Cabinet approved draft 17 Nov 2026, not gazetted"
+    }
   },
   "deadlines": {
     "pnd_wht": {
@@ -153,8 +160,8 @@
       "paper": "09-30",
       "online_extra_days": 8
     },
-    "verified": "2026-11-12",
-    "source": "MoF notice on online filing extension (filings due 1 Feb 2024 - 31 Jan 2027); verified 2026-11-11; PP.36 paper within 7 days after month end, online 15 days (rd.go.th/46202.html), re-verified 2026-11-12",
+    "verified": "2026-12-01",
+    "source": "MoF notice on online filing extension (filings due 1 Feb 2024 - 31 Jan 2027); verified 2026-11-11; PP.36 paper within 7 days after month end, online 15 days (rd.go.th/46202.html), re-verified 2026-11-12; online extension still ends 31 Jan 2027, no renewal notice yet (checked 2026-12-01)",
     "online_extension_valid_until": "2027-01-31"
   },
   "property": {
@@ -361,7 +368,7 @@
     }
   },
   "minimum_wage": {
-    "notification": "Wage Committee No. 14, in force 2025-07-01, still current Nov 2026",
+    "notification": "Wage Committee No. 14, in force 2025-07-01, still current 1 Dec 2026 (Wage Committee meets 4 Dec 2026 on 2027 rates)",
     "daily_thb": {
       "bangkok": 400,
       "phuket": 400,
@@ -373,7 +380,7 @@
       "hotels_type_2_3_4_nationwide": 400,
       "entertainment_venues_nationwide": 400
     },
-    "verified": "2026-11-11",
+    "verified": "2026-12-01",
     "source": "Royal Gazette 1 Jul 2025; Thai press and MoL summaries"
   },
   "severance_days": {

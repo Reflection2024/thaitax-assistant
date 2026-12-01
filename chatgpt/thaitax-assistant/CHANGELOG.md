@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.0-rc.18 (2026-12-01): monthly update
+- e-WHT 1% is now law: Ministerial Regulation No. 402 (B.E. 2569), Royal Gazette vol. 143 part 63 Kor, 9 Oct 2026, for payments 1 Jan 2026 – 31 Dec 2027. The "confirm it is gazetted first" caveat is removed.
+- New temporary allowance for tax year 2026: flood-repair costs up to THB 100,000 (house) and THB 30,000 (vehicle) for damage 15 May – 31 Dec 2026 in declared disaster areas (Royal Gazette vol. 143 part 72 Kor, 13 Nov 2026). Added to `facts/individuals.md`, `pnd90-annual-return.md` and `rates.json` (pit.temporary_allowances_2026). The Thai-Cambodia border-damage deduction approved by the Cabinet on 17 Nov 2026 is noted as a draft, not law.
+- Re-verified 1 Dec 2026: online-filing extension still ends 31 Jan 2027 (no renewal yet); minimum wage Notification 14 still current (Wage Committee meets 4 Dec 2026); foreign-income remittance relief still not law; official forms unchanged (13 of 15 matched; see the PR for the rest).
+
 ## 1.0.0-rc.17 (2026-11-12): standard automation set
 - Setup now offers a standard set, pre-selected where it fits: monthly pack on the 1st, the 25th nudge, overdue invoices with reminders drafted, supplier payments check before the 7th, visa and permits for the user and family, the 180-day counter, family budget month. The rest stay under "Show me all".
 - Every run gathers documents from Gmail (including the bank's monthly e-statement), the user's Google Drive folder and FlowAccount, files them in the month's folder, and lists by name anything still to upload. Setup asks for these sources and saves them in the profile.
