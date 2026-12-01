@@ -54,7 +54,7 @@ Tax year 2026 values as reported (verify each season):
 - **Thai ESG:** 30% of income, up to THB 300,000 (2024–2026).
 - **Mortgage interest** on a Thai residence: up to THB 100,000.
 - **New house construction** with a VAT-registered contractor: THB 10,000 per THB 1m, up to THB 100,000 (if extended; verify).
-- **Temporary stimulus allowances** (Easy E-Receipt, tourism and similar): only if enacted for that tax year. Professional sources reported none approved for 2026. **Verify.**
+- **Temporary stimulus allowances** (Easy E-Receipt, tourism and similar): only if enacted for that tax year. No shopping scheme was enacted for 2026. **Flood repairs (2026):** up to THB 100,000 for a house and THB 30,000 for a vehicle, for damage 15 May – 31 Dec 2026 in a declared disaster area (Royal Gazette 13 Nov 2026; see `facts/individuals.md`). A border-damage deduction is still a draft. **Verify.**
 - **Age 65+ or disabled:** up to THB 190,000 of income exempt (Income Exemption Entitlement form).
 
 Most allowances need **Thai** providers (Thai insurer, Thai fund, Thai bank) and Thai documents. Foreign policies and pensions usually do not qualify. Say so.
