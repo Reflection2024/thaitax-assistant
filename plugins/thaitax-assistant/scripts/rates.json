@@ -45,8 +45,8 @@
       0.02
     ],
     "e_wht_valid_until": "2027-12-31",
-    "verified": "2026-11-12",
-    "source": "rd.go.th withholding tables; e-WHT 1% extension to 31 Dec 2027 approved by Cabinet 16 Jun 2026 (retroactive from 1 Jan 2026); confirm the Ministerial Regulation is gazetted before applying"
+    "verified": "2027-01-01",
+    "source": "rd.go.th withholding tables; e-WHT 1% (5/3/2% -> 1%) for payments 1 Jan 2026 - 31 Dec 2027 under Ministerial Regulation No. 402 (B.E. 2569), Royal Gazette 9 Oct 2026 (SMLSoft, Enersys summaries); verified 2027-01-01"
   },
   "pit": {
     "bands": [
@@ -153,8 +153,8 @@
       "paper": "09-30",
       "online_extra_days": 8
     },
-    "verified": "2026-11-12",
-    "source": "MoF notice on online filing extension (filings due 1 Feb 2024 - 31 Jan 2027); verified 2026-11-11; PP.36 paper within 7 days after month end, online 15 days (rd.go.th/46202.html), re-verified 2026-11-12",
+    "verified": "2027-01-01",
+    "source": "MoF notice on online filing extension (filings due 1 Feb 2024 - 31 Jan 2027); verified 2026-11-11; PP.36 paper within 7 days after month end, online 15 days (rd.go.th/46202.html), re-verified 2026-11-12; 2027-01-01: no renewal of the online extension published yet (current ends 31 Jan 2027)",
     "online_extension_valid_until": "2027-01-31"
   },
   "property": {
@@ -292,10 +292,10 @@
       "vacant_uses": "commercial",
       "vacant_surcharge_per_3_years": 0.003,
       "vacant_cap": 0.03,
-      "payment_month": "April (often extended; 2026 extended to June-August)",
+      "payment_month": "June 2027 (MoI notice 23 Nov 2026 moved the 2027 deadline from April; instalments June, July, August)",
       "note": "Computed in tiers (ขั้นบันได): each slice of value at its band rate; base = official appraised value (land + building). The local authority's assessment notice is final; compare against it. Rental condos in Bangkok under review for reclassification to commercial (July 2026).",
-      "verified": "2026-11-11",
-      "source": "Land and Building Tax Act B.E. 2562 s.42 (tiered), s.46 (30 April), s.52 (instalments), s.73 (appeal 30 days); Royal Decree on rates B.E. 2564; verified 2026-11-11"
+      "verified": "2027-01-01",
+      "source": "Land and Building Tax Act B.E. 2562 s.42 (tiered), s.46 (30 April), s.52 (instalments), s.73 (appeal 30 days); Royal Decree on rates B.E. 2564; verified 2026-11-11; 2027 timetable: Ministry of Interior notice of 23 Nov 2026 (assessments in April, payment by June, instalments June-August), published by local authorities, verified 2027-01-01"
     },
     "sale": {
       "transfer_fee": 0.02,

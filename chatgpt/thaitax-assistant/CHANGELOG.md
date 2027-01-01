@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.0-rc.18 (2027-01-01): monthly update
+- e-WHT 1%: now law. Ministerial Regulation No. 402 (B.E. 2569), Royal Gazette 9 Oct 2026, sets 1% (instead of 5/3/2%) for payments through e-WHT from 1 Jan 2026 to 31 Dec 2027. The "confirm it is gazetted" caveat is removed.
+- Land and building tax 2027: Ministry of Interior notice of 23 Nov 2026 moves the payment deadline from April to June 2027 (instalments June, July, August; assessments sent in April).
+- Re-verified, unchanged: all 15 official forms, VAT 7% to 30 Sep 2027, SSO ceiling 17,500, minimum wage (Notification 14; new board not yet decided), PIT bands, transfer fee 0.01% to 30 Jun 2027, foreign-income relief still a draft. Online-filing 8-day extension still ends 31 Jan 2027, no renewal published yet. Easy e-Receipt 2027 not approved yet.
+
 ## 1.0.0-rc.17 (2026-11-12): standard automation set
 - Setup now offers a standard set, pre-selected where it fits: monthly pack on the 1st, the 25th nudge, overdue invoices with reminders drafted, supplier payments check before the 7th, visa and permits for the user and family, the 180-day counter, family budget month. The rest stay under "Show me all".
 - Every run gathers documents from Gmail (including the bank's monthly e-statement), the user's Google Drive folder and FlowAccount, files them in the month's folder, and lists by name anything still to upload. Setup asks for these sources and saves them in the profile.
