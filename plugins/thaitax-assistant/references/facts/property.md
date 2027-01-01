@@ -4,7 +4,7 @@ Last verified: 2026-11-11. Re-verify before use (see `_index.md` and `../researc
 
 ## Annual land and building tax (ภาษีที่ดินและสิ่งปลูกสร้าง)
 
-- Owner on **1 January** pays. The local authority (อบต. / เทศบาล) sends the assessment, usually February–April. By law payment is due by **30 April** (s.46; often extended, for example to June–August in 2026), with instalments allowed from THB 3,000 (s.52, apply first). **Appeal** to the local executive within **30 days** of receiving the notice (s.73). Always use the dates on the notice.
+- Owner on **1 January** pays. The local authority (อบต. / เทศบาล) sends the assessment, usually February–April. By law payment is due by **30 April** (s.46; often extended: for **2027** the Ministry of Interior notice of 23 Nov 2026 moves assessments to April, payment to **June 2027**, instalments to June, July and August; verified 2027-01-01), with instalments allowed from THB 3,000 (s.52, apply first). **Appeal** to the local executive within **30 days** of receiving the notice (s.73). Always use the dates on the notice.
 - The base is the **official appraised value** of land plus building (Treasury Department lists; a new valuation cycle starts in 2027, so expect changes).
 - Classified by **actual use:** main home, other residential, commercial / other, agricultural, vacant. The tax is computed **in tiers** (ขั้นบันได, s.42 para 1): each slice of value is taxed at its band rate. Some bank and press summaries apply one rate to the whole value; the plugin follows the Act and compares against the notice.
 - **Main home** (owner of land and building, registered in the house book on 1 Jan): exempt up to THB 50m. If the owner owns the building only: exempt up to THB 10m.
